@@ -18,7 +18,7 @@
     "test": "mocha --timeout 10000 --slow 5000"
   },
   "peerDependencies": {
-    "jsdom": ">=24 <=30",
+    "jsdom": ">=24 <=31",
     "karma": ">=3 <=6"
   },
   "license": "MIT",
